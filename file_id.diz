@@ -1,8 +1,8 @@
 
 Program name : Exeinfo Pe 
-Version      : 0.1.0.0 ( 1259 + 215 signatures x64 ) 
-             : Ext_detector - v7.9.1 ( 791 non exe signatures )
-             : external signatures : userdb.txt : 4469
+Version      : 0.1.0.1 Beta ( 1259 + 218 signatures x64 ) 
+             : Ext_detector - v7.9.1 ( 791a non exe signatures )
+             : external signatures : userdb.txt : 4470
 Author	     : A.S.L Soft
 E-Mail       : asl@onet.eu
 WWW          : http://www.exeinfo.xn.pl 
@@ -24,18 +24,16 @@ Requirements : min. 486, 666MHz
 Added on this version only :
 
 
-- Inno unpacker updated to : v.2.67.11
-- added VMProtect Static Unpacker if LZMA used - exe is protected but all sections unpacked
-  ( v2.x - 3.x , not work if Delphi compiler used , other unpacking +-70% files )
-- "x" key unpack with upx if on path exist
-- fixed ARMv8 x64 Microsoft VC++ 14.00 
-- fixed VMProtect DLL files
-- old signatures strong updated , new added
+- Inno unpacker updated to : v.2.71.1
+
+- added Config GUI - Sound FX : OFF
+- fixed wrong .NET protectors detections
 - many changes on diagnose , can generate strange txt results
 
 
 
-		  A.S.L  ( c )  2026.08.20
+		  A.S.L  ( c )  2026.09.09
+
 
 
 
